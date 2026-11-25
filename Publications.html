@@ -11,6 +11,69 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+
+		<style>
+
+/* Research highlights: local addition, matched to the existing Phantom theme. */
+#research-highlights { margin: 0 0 3.8em; }
+#research-highlights .highlight-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5em;
+  align-items: stretch;
+}
+#research-highlights .highlight-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: solid 1px #c9c9c9;
+  border-radius: 4px;
+  background: #fff;
+}
+#research-highlights .highlight-figure { display: block; margin: 0; padding: 0; }
+#research-highlights .highlight-figure a { display: block; border: 0; }
+#research-highlights .highlight-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 720 / 440;
+  object-fit: cover;
+  border: 0;
+  border-radius: 0;
+}
+#research-highlights .highlight-content { padding: 1.2em 1.3em 1.35em; }
+#research-highlights .highlight-title {
+  font-size: 1em;
+  line-height: 1.45;
+  font-weight: 900;
+  text-transform: none;
+  letter-spacing: 0;
+  margin: 0 0 0.85em;
+}
+#research-highlights .highlight-title a { border-bottom: 0; }
+#research-highlights .highlight-authors,
+#research-highlights .highlight-journal,
+#research-highlights .highlight-summary {
+  margin: 0 0 0.7em;
+  font-size: 0.92em;
+  line-height: 1.65;
+}
+#research-highlights .highlight-authors { color: #777; }
+#research-highlights .highlight-journal { margin-bottom: 0.85em; }
+#research-highlights .highlight-summary { margin-bottom: 0; }
+#research-highlights .highlight-title a:focus-visible,
+#research-highlights .highlight-figure a:focus-visible {
+  outline: 2px solid #f2849e;
+  outline-offset: 2px;
+}
+@media screen and (max-width: 980px) {
+  #research-highlights .highlight-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media screen and (max-width: 600px) {
+  #research-highlights .highlight-grid { grid-template-columns: minmax(0, 1fr); }
+}
+		</style>
 	</head>
 	<body class="is-preload">
 		<!-- Wrapper -->
@@ -55,6 +118,58 @@
 							<h1>Publications</h1>
 
 							<!-- <span class="image main"><img src="images/pic13.jpg" alt="" /></span> -->
+							
+							<!-- BEGIN RESEARCH HIGHLIGHTS: additional content only -->
+							<section id="research-highlights" aria-labelledby="research-highlights-heading">
+								<h2 id="research-highlights-heading">Highlights</h2>
+								<div class="highlight-grid">
+									<article class="highlight-card">
+										<figure class="highlight-figure">
+											<a href="https://doi.org/10.1007/s00348-020-03095-2" aria-label="View paper: Unsteady lift on a high-amplitude pitching aerofoil"><img src="images/PitchingNACA0018s.png" alt="Pitching aerofoil" loading="lazy" /></a>
+										</figure>
+										<div class="highlight-content">
+											<h3 class="highlight-title"><a href="https://doi.org/10.1007/s00348-020-03095-2">Unsteady lift on a high-amplitude pitching aerofoil</a></h3>
+											<p class="highlight-authors"><b>S. Otomo</b>, S. Henne, K. Mulleners, K. Ramesh, I. M. Viola</p>
+											<p class="highlight-journal"><a href="https://doi.org/10.1007/s00348-020-03095-2"><i>Experiments in Fluids</i> <b>62</b>, 6 (2021)</a></p>
+											<p class="highlight-summary">Force and flow measurements reveal how large-amplitude pitching generates unsteady lift and how leading- and trailing-edge vortex dynamics affect its prediction.</p>
+										</div>
+									</article>
+									<article class="highlight-card">
+										<figure class="highlight-figure">
+											<a href="https://doi.org/10.1016/j.expthermflusci.2026.111745" aria-label="View paper: Trailing-edge plasma flow control enhances unsteady lift on pitching aerofoils"><img src="images/PitchingNACA0015_KH.png" alt="Trailing-edge plasma actuation on a pitching aerofoil" loading="lazy" /></a>
+										</figure>
+										<div class="highlight-content">
+											<h3 class="highlight-title"><a href="https://doi.org/10.1016/j.expthermflusci.2026.111745">Trailing-edge plasma flow control enhances unsteady lift on pitching aerofoils</a></h3>
+											<p class="highlight-authors">R. Yoshioka, H. Nishida, A. Oyama, <b>S. Otomo</b></p>
+											<p class="highlight-journal"><a href="https://doi.org/10.1016/j.expthermflusci.2026.111745"><i>Experimental Thermal and Fluid Science</i> <b>175</b>, 111745 (2026)</a></p>
+											<p class="highlight-summary">Trailing-edge plasma actuation modifies leading-edge vortex development, increasing the mean lift of a pitching aerofoil by up to 43%.</p>
+										</div>
+									</article>
+									<article class="highlight-card">
+										<figure class="highlight-figure">
+											<a href="https://doi.org/10.1103/6t5l-spq1" aria-label="View paper: Scaling unsteady load alleviation in airfoils with flexible trailing-edges"><img src="images/FlexTE_key_s.jpg" alt="Conceptual illustration of a deforming flexible trailing edge" loading="lazy" /></a>
+										</figure>
+										<div class="highlight-content">
+											<h3 class="highlight-title"><a href="https://doi.org/10.1103/6t5l-spq1">Scaling unsteady load alleviation in airfoils with flexible trailing-edges</a></h3>
+											<p class="highlight-authors"><b>S. Otomo</b>, A. Young, E. McCarthy, I. M. Viola</p>
+											<p class="highlight-journal"><a href="https://doi.org/10.1103/6t5l-spq1"><i>Physical Review Fluids</i> <b>10</b>, 114102 (2025)</a></p>
+											<p class="highlight-summary">A scaling framework describes flexible trailing-edge response and its ability to mitigate unsteady aerodynamic loading.</p>
+										</div>
+									</article>
+									<article class="highlight-card">
+										<figure class="highlight-figure">
+											<a href="https://doi.org/10.1007/s00348-025-03962-w" aria-label="View paper: Vortex force map method to estimate unsteady forces from snapshot flowfield measurements"><img src="images/VFM_icon.png" alt="Conceptual illustration of a vortex force map derived from a flowfield" loading="lazy" /></a>
+										</figure>
+										<div class="highlight-content">
+											<h3 class="highlight-title"><a href="https://doi.org/10.1007/s00348-025-03962-w">Vortex force map method to estimate unsteady forces from snapshot flowfield measurements</a></h3>
+											<p class="highlight-authors"><b>S. Otomo</b>, P. Gehlert, H. Babinsky, J. Li</p>
+											<p class="highlight-journal"><a href="https://doi.org/10.1007/s00348-025-03962-w"><i>Experiments in Fluids</i> <b>66</b>, 64 (2025)</a></p>
+											<p class="highlight-summary">The vortex force map method estimates unsteady aerodynamic forces from individual PIV snapshots, without requiring time-resolved flow measurements.</p>
+										</div>
+									</article>
+								</div>
+							</section>
+							<!-- END RESEARCH HIGHLIGHTS -->
 							<h2>Journal papers</h2>
 							<!-- <span class="image right"><img src="images/Savo_Vorticity.png" alt="" /></span> -->
 							<!-- <span class="image right"><img src="images/omega64sym300.png" alt="" /></span> -->
@@ -66,7 +181,7 @@
 									<li>T. Mitabe, H.J. Park, <b>S. Otomo</b>, Y. Tasaka, “Three-body interaction of Savonius turbines” (under review)</li>
 									<!-- <li><b>S. Otomo</b>, Y. Murai, T. Yamaguchi, “Flowfields around an array of air conditioner outdoor units” (in preparation)</li> -->
 									<li>A. Sumi, <b>S. Otomo</b>, H. Nishida, “Adaptive camber aerofoils for load alleviation” (under review)</li>
-									<li>A. Nishizawa, A. Hatamoto, <b>S. Otomo</b>, H. Nishida, “Modelling heat transder plasma actuators in forced convection” (under review) | <a href="http://dx.doi.org/10.2139/ssrn.6665792">Preprint</a></li>
+									<li>A. Nishizawa, A. Hatamoto, <b>S. Otomo</b>, H. Nishida, “Modelling heat transder plasma actuators in forced convection” (under review) | <a href="https://dx.doi.org/10.2139/ssrn.6665792">Preprint</a></li>
 									<li><b>S. Otomo</b>, R. Yoshioka, H. Nishida, Y. Murai “The effect of turbulence on Savonius turbines” (under review) | <a href="https://dx.doi.org/10.2139/ssrn.6235627">Preprint</a></li>
 							        <li><b>S. Otomo</b>, K. Mulleners, K. Ramesh, I.M. Viola, “Modelling vortex dynamics of high-amplitude pitching aerofoil” (under review)</li>
 							        <li>N. Takada, A. Watanabe, S. Shimomura, <b>S. Otomo</b>, H. Nishida, “Explainability of deep reinforcement learning-based closed-loop control for flow separation around an airfoil” (under review)</li>
